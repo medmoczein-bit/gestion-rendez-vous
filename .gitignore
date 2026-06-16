@@ -1,0 +1,18 @@
+# Back-end (Java / Maven)
+Back-end/rendezvous/target/
+Back-end/rendezvous/*.log
+Back-end/rendezvous/.mvn/wrapper/*.jar
+Back-end/rendezvous/mvnw
+Back-end/rendezvous/mvnw.cmd
+Back-end/rendezvous/HELP.md
+Back-end/.idea/
+Back-end/*.iml
+
+# Front-end (React / Node)
+FAront-end/front-rdv/node_modules/
+FAront-end/front-rdv/build/
+FAront-end/front-rdv/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
